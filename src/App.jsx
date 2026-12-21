@@ -1,12 +1,8 @@
-import { textMessage } from '@/utils/test'
 import './App.css'
+import AppRouter from '@/routes/AppRouter'
 
 function App() {
-  return (
-    <>
-      <section id="spacer">{textMessage}</section>
-    </>
-  )
+  return <AppRouter />
 }
 
 export default App
