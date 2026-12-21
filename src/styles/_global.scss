@@ -1,15 +1,21 @@
 @use './abstracts/variables' as v;
 
-body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+html {
+  font-size: 100%;
+}
 
-  color: v.$color-text;
-  background-color: v.$color-background;
-  margin: 0;
+body {
+  font-family: v.$font-family-base;
+  font-size: v.$font-size-base;
+  font-weight: v.$font-weight-regular;
+  line-height: v.$line-height-base;
+
+  -webkit-font-smoothing: antialiased;
 }
 
 button,
 input,
-textarea {
+textarea,
+select {
   font-family: inherit;
 }
